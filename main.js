@@ -222,7 +222,7 @@ var assemblies = [
     "name": "Ombor.API",
     "classes": [
       { "name": "Ombor.API.Controllers.ActivityController", "rp": "Ombor.API_ActivityController.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 44, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
-      { "name": "Ombor.API.Controllers.AuthController", "rp": "Ombor.API_AuthController.html", "cl": 40, "ucl": 23, "cal": 63, "tl": 248, "cb": 19, "tb": 40, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
+      { "name": "Ombor.API.Controllers.AuthController", "rp": "Ombor.API_AuthController.html", "cl": 40, "ucl": 23, "cal": 63, "tl": 246, "cb": 19, "tb": 40, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.API.Controllers.CategoriesController", "rp": "Ombor.API_CategoriesController.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 110, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.API.Controllers.DashboardController", "rp": "Ombor.API_DashboardController.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 27, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.API.Controllers.DebtsController", "rp": "Ombor.API_DebtsController.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 36, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
@@ -274,6 +274,7 @@ var assemblies = [
       { "name": "Ombor.Application.Helpers.PayrollPeriod", "rp": "Ombor.Application_PayrollPeriod.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 18, "cb": 2, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Helpers.PhoneNumbers", "rp": "Ombor.Application_PhoneNumbers.html", "cl": 25, "ucl": 0, "cal": 25, "tl": 79, "cb": 59, "tb": 60, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Helpers.SearchText", "rp": "Ombor.Application_SearchText.html", "cl": 30, "ucl": 0, "cal": 30, "tl": 100, "cb": 44, "tb": 44, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
+      { "name": "Ombor.Application.Localization.SmsTexts", "rp": "Ombor.Application_SmsTexts.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 35, "cb": 8, "tb": 8, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Localization.SupportedLanguages", "rp": "Ombor.Application_SupportedLanguages.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 19, "cb": 2, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Mappings.CategoryMappings", "rp": "Ombor.Application_CategoryMappings.html", "cl": 18, "ucl": 0, "cal": 18, "tl": 37, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Mappings.EmployeeMappings", "rp": "Ombor.Application_EmployeeMappings.html", "cl": 57, "ucl": 0, "cal": 57, "tl": 81, "cb": 16, "tb": 28, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
@@ -297,7 +298,7 @@ var assemblies = [
       { "name": "Ombor.Application.Services.Activity.ActivityLookups", "rp": "Ombor.Application_ActivityLookups.html", "cl": 16, "ucl": 0, "cal": 16, "tl": 212, "cb": 12, "tb": 12, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.Activity.ActivityQueries", "rp": "Ombor.Application_ActivityQueries.html", "cl": 64, "ucl": 3, "cal": 67, "tl": 170, "cb": 44, "tb": 48, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.Activity.ActivityRow", "rp": "Ombor.Application_ActivityRow.html", "cl": 41, "ucl": 1, "cal": 42, "tl": 124, "cb": 58, "tb": 80, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
-      { "name": "Ombor.Application.Services.AuthService", "rp": "Ombor.Application_AuthService.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 283, "cb": 2, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
+      { "name": "Ombor.Application.Services.AuthService", "rp": "Ombor.Application_AuthService.html", "cl": 5, "ucl": 0, "cal": 5, "tl": 278, "cb": 2, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.BusinessClock", "rp": "Ombor.Application_BusinessClock.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 29, "cb": 4, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.CategoryService", "rp": "Ombor.Application_CategoryService.html", "cl": 10, "ucl": 0, "cal": 10, "tl": 89, "cb": 4, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.Dashboard.DashboardSeriesBuilder", "rp": "Ombor.Application_DashboardSeriesBuilder.html", "cl": 2, "ucl": 0, "cal": 2, "tl": 113, "cb": 4, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
@@ -318,7 +319,7 @@ var assemblies = [
       { "name": "Ombor.Application.Services.OrganizationService", "rp": "Ombor.Application_OrganizationService.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 79, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.OrganizationSetupService", "rp": "Ombor.Application_OrganizationSetupService.html", "cl": 7, "ucl": 0, "cal": 7, "tl": 75, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.OtpCodeProvider", "rp": "Ombor.Application_OtpCodeProvider.html", "cl": 13, "ucl": 0, "cal": 13, "tl": 124, "cb": 2, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
-      { "name": "Ombor.Application.Services.PasswordResetService", "rp": "Ombor.Application_PasswordResetService.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 113, "cb": 4, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
+      { "name": "Ombor.Application.Services.PasswordResetService", "rp": "Ombor.Application_PasswordResetService.html", "cl": 1, "ucl": 0, "cal": 1, "tl": 117, "cb": 4, "tb": 4, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.PaymentQueries", "rp": "Ombor.Application_PaymentQueries.html", "cl": 91, "ucl": 21, "cal": 112, "tl": 219, "cb": 16, "tb": 24, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.PaymentService", "rp": "Ombor.Application_PaymentService.html", "cl": 4, "ucl": 1, "cal": 5, "tl": 272, "cb": 0, "tb": 0, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
       { "name": "Ombor.Application.Services.ProductService", "rp": "Ombor.Application_ProductService.html", "cl": 39, "ucl": 0, "cal": 39, "tl": 300, "cb": 24, "tb": 24, "cm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "hc": [], "metrics": { } },
@@ -550,7 +551,7 @@ var riskHotspots = [
       { "value": 74, "exceeded": false },
     ]},
   {
-    "assembly": "Ombor.API", "class": "Ombor.API.Controllers.AuthController", "reportPath": "Ombor.API_AuthController.html", "methodName": "ClearRefreshTokenCookie()", "methodShortName": "ClearRefreshTokenCookie()", "fileIndex": 0, "line": 221,
+    "assembly": "Ombor.API", "class": "Ombor.API.Controllers.AuthController", "reportPath": "Ombor.API_AuthController.html", "methodName": "ClearRefreshTokenCookie()", "methodShortName": "ClearRefreshTokenCookie()", "fileIndex": 0, "line": 219,
     "metrics": [
       { "value": 72, "exceeded": true },
       { "value": 8, "exceeded": false },

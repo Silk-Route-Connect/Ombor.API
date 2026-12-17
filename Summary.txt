@@ -1,22 +1,22 @@
 Summary
-  Generated on: 10/08/2026 - 17:29:42
-  Coverage date: 10/08/2026 - 17:22:05 - 10/08/2026 - 17:29:40
+  Generated on: 12/17/2026 - 17:42:07
+  Coverage date: 12/17/2026 - 17:32:58 - 12/17/2026 - 17:42:05
   Parser: MultiReport (2x Cobertura, 2x OpenCover)
   Assemblies: 6
-  Classes: 283
-  Files: 280
+  Classes: 284
+  Files: 281
   Line coverage: 95.8%
-  Covered lines: 4800
+  Covered lines: 4807
   Uncovered lines: 208
-  Coverable lines: 5008
-  Total lines: 18465
-  Branch coverage: 84.4% (2212 of 2620)
-  Covered branches: 2212
-  Total branches: 2620
-  Method coverage: 93.5% (1190 of 1272)
-  Covered methods: 1190
-  Total methods: 1272
-  Tag: 293_37815820639
+  Coverable lines: 5015
+  Total lines: 18497
+  Branch coverage: 84.4% (2220 of 2628)
+  Covered branches: 2220
+  Total branches: 2628
+  Method coverage: 93.5% (1196 of 1278)
+  Covered methods: 1196
+  Total methods: 1278
+  Tag: 294_50114740316
 
 Ombor.API                                                                               88.7%
   Ombor.API.Controllers.ActivityController                                             100.0%
@@ -70,6 +70,7 @@ Ombor.Application                                                               
   Ombor.Application.Helpers.PayrollPeriod                                              100.0%
   Ombor.Application.Helpers.PhoneNumbers                                               100.0%
   Ombor.Application.Helpers.SearchText                                                 100.0%
+  Ombor.Application.Localization.SmsTexts                                              100.0%
   Ombor.Application.Localization.SupportedLanguages                                    100.0%
   Ombor.Application.Mappings.CategoryMappings                                          100.0%
   Ombor.Application.Mappings.EmployeeMappings                                          100.0%
